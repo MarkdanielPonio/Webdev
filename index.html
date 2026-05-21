@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MDP</title>
+<!--<link rel="stylesheet" href="style.css">-->
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght=0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">MDP<span>.</span></a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#certifications">Certs</a></li>
+    <li><a href="#projects">Work</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="about" style="padding-top: 0; padding-bottom: 0;">
+  <div class="hero">
+    <div class="hero-content">
+      <p class="hero-eyebrow">Available for work</p>
+      <h1 class="hero-name">
+        I'm
+        <span class="line2">Mark</span>
+        <span class="line3">Ponio</span>
+      </h1>
+      <p class="hero-bio">
+        I design and build digital products that sit at the intersection of beautiful and functional. 
+        Configuring network devices, server, and troubleshooting is my passion.
+      </p>
+      <div class="hero-ctas">
+        <a href="#projects" class="btn-primary">View my work</a>
+        <a href="#contact" class="btn-ghost">Get in touch</a>
+      </div>
+    </div>
+
+    <div class="hero-photo-wrap">
+      <div class="photo-frame">
+        <div class="photo-bg-shape"></div>
+        <div class="photo-img">
+          <div class="photo-placeholder">
+            <img src="Image/9ffd6322-b8f6-40bf-9557-fa700a7b3e68.jpg" alt="Photo with suit" >
+          </div>
+        </div>
+        <div class="photo-badge">
+          <span class="num">3+</span>
+          Years<br>Experience
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-bar">
+  <div class="stats-inner">
+    <div class="stat">
+      <div class="stat-num">5+</div>
+      <div class="stat-label">Projects shipped</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">12</div>
+      <div class="stat-label">Certifications</div>
+    </div>
+
+    <div class="stat">
+      <div class="stat-num">100%</div>
+      <div class="stat-label">Commitment</div>
+    </div>
+  </div>
+</div>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications" class="certs-section">
+    
+  <div class="container">
+    <p class="section-label">Credentials</p>
+    <h2 class="section-title">Certifications</h2>
+    <p class="section-sub">Formal recognitions of expertise across networking, hardware servicing, and software development.</p>
+
+    <div class="certs-grid">
+      <!-- Card 1 -->
+      <div class="cert-card" data-reveal onclick="openCertModal('Image/NCII.jpg')">
+        <div class="cert-img-container">
+          <!-- Replace placeholder below with your real certification badge/image link:
+               <img src="aws-badge.png" alt="AWS Certificate"> -->
+          <div class="cert-img-placeholder"><img src="Image/NCII.jpg"></div>
+        </div>
+        <div>
+          <div class="cert-meta-top">
+            <span class="cert-year">2025</span>
+            <div class="cert-name">Computer System Servicing</div>
+          </div>
+          <div class="cert-issuer">CSS NCII</div>
+          <div class="cert-tags">
+            <span class="cert-tag">COC I</span>
+            <span class="cert-tag">COC II</span>
+            <span class="cert-tag">COC III</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="cert-card" data-reveal onclick="openCertModal('Image/Networking.PNG')">
+        <div class="cert-img-container">
+          <div class="cert-img-placeholder"><img src="Image/Networking.PNG"></div>
+        </div>
+        <div>
+          <div class="cert-meta-top">
+            <span class="cert-year">2026</span>
+            <div class="cert-name">Introduction to Networking</div>
+          </div>
+          <div class="cert-issuer">CCNA</div>
+          <div class="cert-tags">
+            <span class="cert-tag">Networking</span>
+            
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="cert-card" data-reveal onclick="openCertModal('Image/Hardware.PNG')">
+        <div class="cert-img-container">
+          <div class="cert-img-placeholder"><img src="Image/Hardware.PNG"></div>
+        </div>
+        <div>
+          <div class="cert-meta-top">
+            <span class="cert-year">2024</span>
+            <div class="cert-name">PC Hardware and Software</div>
+          </div>
+          <div class="cert-issuer">IT Essentials</div>
+          <div class="cert-tags">
+            <span class="cert-tag">CISCO</span>
+            
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="cert-card" data-reveal onclick="openCertModal('Image/Python.PNG')">
+        <div class="cert-img-container">
+          <div class="cert-img-placeholder"><img src="Image/Python.PNG"></div>
+        </div>
+        <div>
+          <div class="cert-meta-top">
+            <span class="cert-year">2024</span>
+            <div class="cert-name">Programming Essentians in Python</div>
+          </div>
+          <div class="cert-issuer">PCAP</div>
+          <div class="cert-tags">
+            <span class="cert-tag">Python</span>
+            
+          </div>
+        </div>
+      </div>
+
+      
+    </div>
+  </div>
+</section>
+
+
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="container">
+    <p class="section-label">Selected work</p>
+    <h2 class="section-title">Projects</h2>
+    <p class="section-sub">A curated selection of things I've built — from side experiments to shipped products.</p>
+
+    <div class="projects-grid">
+  <!-- Card 1 -->
+    <div class="project-card" data-reveal>
+        <div class="project-thumb">
+        <img src="Image/System.PNG" class="project-image">
+        </div>
+        <div class="project-body">
+          <div class="project-type">Mobile & Web-based:UI/UX</div>
+          <div class="project-name">Boarding House Finder Sytem</div>
+          <div class="project-desc">App Dev. project that will help local of Guagua who are having difficulty in finding a boarding house.</div>
+          <div class="project-footer">
+            <div class="project-stack">
+              <span class="stack-badge">Figma</span>
+              <span class="stack-badge">Html</span>
+              <span class="stack-badge">CSS</span>
+              <span class="stack-badge">PHP.</span>
+            </div>
+            <a href="https://bhfinder-three.vercel.app/" class="project-link" target="_blank">View
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 12L12 2M12 2H6M12 2v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card" data-reveal>
+        <div class="project-thumb">
+        <img src="Image/proj2.PNG" class="project-image">
+        </div>
+        <div class="project-body">
+          <div class="project-type">Mobile & Web-based: UI/UX</div>
+          <div class="project-name">Gym Management System</div>
+          <div class="project-desc">A system that will help the owner of the GYM.</div>
+          <div class="project-footer">
+            <div class="project-stack">
+              <span class="stack-badge">Figma</span>
+              <span class="stack-badge">Semi-capstone</span>
+            </div>
+            <a href="https://www.figma.com/design/gOg36JhIuxWCGDcGdQkaJO/Gruma-s-gym-protoype?node-id=0-1&p=f&t=JnEqGmINK2RHq6To-0" class="project-link" target="_blank">View
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 12L12 2M12 2H6M12 2v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card" data-reveal>
+        <div class="project-thumb">
+        <img src="Image/proj.PNG" class="project-image">
+        </div>
+        <div class="project-body">
+          <div class="project-type">MOBILE: UI/UX</div>
+          <div class="project-name">Mini Capstone Project</div>
+          <div class="project-desc">A UI/UX designed as application that will help the consumer to find seller of dairy products.</div>
+          <div class="project-footer">
+            <div class="project-stack">
+              <span class="stack-badge">Figma</span>
+              <span class="stack-badge">Pinterest</span>
+            </div>
+            <a href="https://www.figma.com/design/WgSrNofhfep6NgCRCD72bm/MINI-CAPSTONE-UI-AND-UX?t=elTbiZkkGE0g4dCq-0" class="project-link" target="_blank">View
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 12L12 2M12 2H6M12 2v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      
+
+      
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact-section">
+  <div class="container">
+    <p class="section-label">Let's talk</p>
+    <h2 class="section-title">Get in touch</h2>
+    <p class="section-sub">Have a project in mind or just want to say hello? I'd love to hear from you.</p>
+
+    <div class="contact-layout">
+      <div class="contact-left">
+        <div class="contact-channels">
+          <a href="mailto:hello@yourname.com" class="channel">
+            <div class="channel-icon">📧</div>
+            <div class="channel-info">
+              <div class="channel-label">Email</div>
+              <div class="channel-value">markdanielponiognc@gmail.com</div>
+            </div>
+            <svg class="channel-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 13L13 3M13 3H7M13 3v6" stroke="#f5f2ed" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </a>
+          
+           
+          </a>
+          <a href="https://github.com/yourname" target="_blank" class="channel">
+            <div class="channel-icon">🐙</div>
+            <div class="channel-info">
+              <div class="channel-label">GitHub</div>
+              <div class="channel-value">github.com/yourname</div>
+            </div>
+            <svg class="channel-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 13L13 3M13 3H7M13 3v6" stroke="#f5f2ed" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </a>
+        </div>
+        <div class="contact-avail">
+          <span class="avail-dot"></span>
+          <span class="avail-text">Currently available for freelance and full-time opportunities.</span>
+        </div>
+      </div>
+
+      <form class="contact-form" onsubmit="handleSubmit(event)">
+        <div class="form-row">
+          <div class="field">
+            <label for="fname">First name</label>
+            <input type="text" id="fname" placeholder="Mark">
+          </div>
+          <div class="field">
+            <label for="lname">Last name</label>
+            <input type="text" id="lname" placeholder="Ponio">
+          </div>
+        </div>
+        <div class="field">
+          <label for="email">Email address</label>
+          <input type="email" id="email" placeholder="mark@example.com">
+        </div>
+        <div class="field">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" placeholder="Let's build something together">
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" placeholder="Tell me about your project, timeline, and goals..."></textarea>
+        </div>
+        <button type="submit" class="form-submit">
+          Send message
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2 8h12M9 3l5 5-5 5" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div id="form-msg" style="font-size:0.8rem; color: rgba(245,242,237,0.5); margin-top: 0.5rem;"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-left">MDP<span>.</span></div>
+  <div class="foot-right">© 2025 Mark Ponio — All rights reserved</div>
+</footer>
+
+<script>
+  // Elements for Intersection Observer Reveal
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('visible'), i * 80);
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('[data-reveal]').forEach(el => observer.observe(el));
+
+  // CERTIFICATION MODAL LOGIC
+  const modal = document.getElementById('certModal');
+  const modalHero = document.getElementById('modalHero');
+  const modalTitle = document.getElementById('modalTitle');
+  const modalIssuer = document.getElementById('modalIssuer');
+  const modalYear = document.getElementById('modalYear');
+  const modalDesc = document.getElementById('modalDesc');
+  const modalTags = document.getElementById('modalTags');
+
+  function openCertModal(name, issuer, year, tags, description, emoji) {
+    modalTitle.textContent = name;
+    modalIssuer.textContent = issuer;
+    modalYear.textContent = year;
+    modalDesc.textContent = description;
+    
+    // Clear & Populate Tags
+    modalTags.innerHTML = '';
+    tags.forEach(tag => {
+      const span = document.createElement('span');
+      span.className = 'cert-tag';
+      span.textContent = tag;
+      modalTags.appendChild(span);
+    });
+
+    // Set Dynamic Placeholder or Real Image
+    // (If using real images, you can change this to accept an image URL parameters)
+    modalHero.innerHTML = `<div class="cert-img-placeholder" style="font-size:5rem;">${emoji}</div>`;
+
+    // Show Modal
+    modal.classList.add('active');
+    document.body.style.overflow = 'hidden'; // Stop page scroll
+  }
+
+  function closeCertModal(event) {
+    modal.classList.remove('active');
+    document.body.style.overflow = ''; // Restore page scroll
+  }
+
+  // Escape key close handling
+  window.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && modal.classList.contains('active')) {
+      closeCertModal();
+    }
+  });
+
+  // Contact form handler
+  function handleSubmit(e) {
+    e.preventDefault();
+    const btn = e.target.querySelector('.form-submit');
+    const msg = document.getElementById('form-msg');
+    btn.textContent = 'Sending…';
+    btn.disabled = true;
+    setTimeout(() => {
+      btn.textContent = '✓ Message sent!';
+      msg.textContent = "Thanks! I'll get back to you within 1–2 business days.";
+      e.target.reset();
+      setTimeout(() => {
+        btn.innerHTML = 'Send message <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2 8h12M9 3l5 5-5 5" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+        btn.disabled = false;
+        msg.textContent = '';
+      }, 4000);
+    }, 1200);
+  }
+</script>
+<!-- The Modal Container -->
+<div id="certModal" class="modal" onclick="closeCertModal()">
+  <span class="close-btn">&times;</span>
+  <img class="modal-content" id="fullCertImage" alt="Enlarged Certification">
+</div>
+
+<script>
+        function openCertModal(imageSrc) {
+          const modal = document.getElementById('certModal');
+          const modalImg = document.getElementById('fullCertImage');
+          
+          modal.style.display = "flex";
+          modalImg.src = imageSrc;
+        }
+
+        function closeCertModal() {
+          const modal = document.getElementById('certModal');
+          modal.style.display = "none";
+        }
+    </script>
+
+</body>
+</html>
